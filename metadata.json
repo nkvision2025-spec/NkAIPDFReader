@@ -1,0 +1,7 @@
+{
+  "name": "AI PDF Reader & Voice Studio",
+  "description": "A professional PDF reading platform with admin controls, dynamic sidebar, dark mode, and AI-powered text-to-speech with voice cloning capabilities using Gemini.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
